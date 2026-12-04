@@ -36,9 +36,13 @@ aside{top:24px;max-height:calc(100dvh - 48px);overflow-y:auto;scrollbar-width:th
 .language-toggle:hover{background:var(--sidebar-line)}
 .language-toggle:focus-visible{outline:2px solid var(--sidebar-accent);outline-offset:3px}
 .language-symbol{font-size:.9rem;font-weight:700;letter-spacing:-.08em}
+.aside-details{margin:18px 0 0;padding:18px 20px;border:2px solid var(--sidebar-accent);border-radius:8px;background:var(--sidebar-bg);box-shadow:var(--shadow)}
+.aside-details p{margin:0 0 13px}.aside-details p:last-child{margin-bottom:0}
+.aside-detail-label{display:block;margin-bottom:3px;color:var(--muted);font:italic .82rem/1.5 Georgia,serif}
+.aside-details a,.aside-details strong{font:bold italic .96rem/1.5 Georgia,serif;color:var(--ink)}
 </style></head><body>
 
-<div class="layout" id="home"><aside><div class="profile"><img alt="Portrait of Zijian Wen" class="avatar" height="172" src="assets/images/id-photo.jpg" width="142"/><h1>Zijian Wen</h1><p class="role" data-i18n="role">2nd-year Master's Student in Computer Technology</p><p class="affiliation" data-i18n="affiliation">Sun Yat-sen University</p><div class="contact-emails"><span class="contact-label" data-i18n="contact-label">Contact</span><a href="mailto:wenzj7@mail2.sysu.edu.cn">wenzj7@mail2.sysu.edu.cn</a><a href="mailto:947063665@qq.com">947063665@qq.com</a></div><div class="profilelinks"><a href="https://github.com/Wenz0101"><img class="link-icon" src="assets/images/github-mark.svg" alt="" aria-hidden="true"/>GitHub</a><button class="language-toggle" type="button" aria-label="Switch to Chinese" aria-pressed="false"><span class="language-symbol" aria-hidden="true">文/A</span><span class="language-toggle-label">中文</span></button></div></div><nav class="section-nav" aria-label="Page sections" data-label-en="Page sections" data-label-zh="页面导航"><p class="section-nav-label" data-i18n="navigation">Navigation</p><div class="section-nav-links"><a href="#about" class="active" aria-current="location" data-i18n="nav-about">About Me</a><a href="#publications">Publications</a><a href="#experience" data-i18n="nav-experience">Internship Experience</a><a href="#education" data-i18n="nav-education">Education</a><a href="#honors" data-i18n="nav-honors">Honors &amp; Awards</a></div></nav></aside>
+<div class="layout" id="home"><aside><div class="profile"><img alt="Portrait of Zijian Wen" class="avatar" height="172" src="assets/images/id-photo.jpg" width="142"/><h1>Zijian Wen</h1><p class="role" data-i18n="role">2nd-year Master's Student in Computer Technology</p><p class="affiliation" data-i18n="affiliation">Sun Yat-sen University</p><div class="contact-emails"><span class="contact-label" data-i18n="contact-label">Contact</span><a href="mailto:wenzj7@mail2.sysu.edu.cn">wenzj7@mail2.sysu.edu.cn</a><a href="mailto:947063665@qq.com">947063665@qq.com</a></div><div class="profilelinks"><a href="https://github.com/Wenz0101"><img class="link-icon" src="assets/images/github-mark.svg" alt="" aria-hidden="true"/>GitHub</a><button class="language-toggle" type="button" aria-label="Switch to Chinese" aria-pressed="false"><span class="language-symbol" aria-hidden="true">文/A</span><span class="language-toggle-label">中文</span></button></div></div><nav class="section-nav" aria-label="Page sections" data-label-en="Page sections" data-label-zh="页面导航"><p class="section-nav-label" data-i18n="navigation">Navigation</p><div class="section-nav-links"><a href="#about" class="active" aria-current="location" data-i18n="nav-about">About Me</a><a href="#publications">Publications</a><a href="#experience" data-i18n="nav-experience">Internship Experience</a><a href="#education" data-i18n="nav-education">Education</a><a href="#honors" data-i18n="nav-honors">Honors &amp; Awards</a></div></nav><div class="aside-details"><p><span class="aside-detail-label" data-i18n="studied-under">Studied under</span><a href="https://0xxz.github.io/" target="_blank" rel="noopener noreferrer">Xiaoxi Zhang</a></p><p><span class="aside-detail-label" data-i18n="lab">Lab</span><strong>SMC</strong></p></div></aside>
 <main><section id="about"><h2 data-i18n="about-heading">About Me</h2><div class="intro"><p data-i18n="about-p1">I am a second-year master's student in Computer Technology at Sun Yat-sen University (SYSU), where I also received my bachelor's degree in Computer Science and Technology in June 2025.</p><p data-i18n="about-p2">My research interests lie in AI systems, with a particular focus on efficient Large Language Model (LLM) inference and serving, speculative decoding, agentic LLM systems, and Mixture-of-Experts (MoE) models.</p><p data-i18n="about-p3">My research aims to improve the efficiency of LLM inference through system-level optimization, including adaptive speculative decoding, workload-aware scheduling, expert prefetching, and computation–communication overlap. I have hands-on experience with inference frameworks such as vLLM and SGLang.</p></div><ul class="tags"><li data-i18n="tag-serving">LLM Serving &amp; Scheduling</li><li data-i18n="tag-speculative">Speculative Decoding</li><li data-i18n="tag-agentic">Agentic LLM Systems</li><li data-i18n="tag-moe">MoE Inference</li></ul></section>
 <section id="publications"><h2>Publications</h2>
 <article class="paper"><img class="paper-figure" src="assets/images/js2-figure-1.png" alt="Figure 1: JS² system overview" data-alt-en="Figure 1: JS² system overview" data-alt-zh="图 1：JS² 系统概览" loading="lazy"/><div class="paper-content"><div class="paper-title"><a href="https://arxiv.org/abs/2611.38629">JS²: Joint Scheduling and Speculative Decoding for Efficient Agentic LLM Inference</a></div><p class="authors"><strong>Zijian Wen</strong>, Liangkun Chen, Jiamin Cao, Ennan Zhai, Songjun Huang, Xu Chen, Xiaoxi Zhang</p><p class="meta">arXiv preprint, 2026 · First Author</p><p class="summary">Jointly optimizes agent-level scheduling and adaptive speculative decoding to reduce end-to-end task completion time.</p><div class="paper-links"><a href="https://arxiv.org/abs/2611.38629"><img class="link-icon arxiv-icon" src="assets/images/arxiv-mark.svg" alt="" aria-hidden="true"/>arXiv</a><a href="https://arxiv.org/pdf/2611.38629"><img class="link-icon" src="assets/images/pdf-mark.svg" alt="" aria-hidden="true"/>PDF</a><a href="https://github.com/Wenz0101/JS2"><img class="link-icon" src="assets/images/code-mark.svg" alt="" aria-hidden="true"/>Code</a></div></div></article>
@@ -73,6 +77,8 @@ const languageText = {
   zh: {
     role: '计算机技术专业硕士研究生（二年级）',
     'contact-label': '联系邮箱',
+    'studied-under': '师从',
+    lab: '实验室',
     affiliation: '中山大学',
     navigation: '页面导航',
     'nav-about': '关于我', 'nav-experience': '实习经历',
@@ -117,20 +123,18 @@ function setLanguage(language) {
     image.alt = lang === 'zh' ? image.dataset.altZh : image.dataset.altEn;
   });
   const button = document.querySelector('.language-toggle');
-  const label = button.querySelector('.language-toggle-label');
-  label.textContent = lang === 'zh' ? 'English' : '中文';
+  button.querySelector('.language-toggle-label').textContent = lang === 'zh' ? 'English' : '中文';
   button.setAttribute('aria-label', lang === 'zh' ? '切换为英文' : 'Switch to Chinese');
-  document.querySelector('.section-nav').setAttribute('aria-label', lang === 'zh' ? '页面导航' : 'Page sections');
   button.setAttribute('aria-pressed', String(lang === 'zh'));
+  document.querySelector('.section-nav').setAttribute('aria-label', lang === 'zh' ? '页面导航' : 'Page sections');
   document.title = lang === 'zh' ? '温子健 | 个人主页' : 'Zijian Wen | Academic Homepage';
   document.querySelector('meta[name="description"]').content = descriptions[lang];
-  try { localStorage.setItem('preferredLanguage', lang); } catch (_) {}
-  window.dispatchEvent(new Event('languagechange'));
+  try { window.localStorage.setItem('preferredLanguage', lang); } catch (_) {}
 }
 const languageButton = document.querySelector('.language-toggle');
-languageButton.addEventListener('click', () => setLanguage(document.documentElement.lang === 'en' ? 'zh' : 'en'));
+languageButton.onclick = () => setLanguage(document.documentElement.lang === 'en' ? 'zh' : 'en');
 let initialLanguage = 'en';
-try { if (localStorage.getItem('preferredLanguage') === 'zh') initialLanguage = 'zh'; } catch (_) {}
+try { if (window.localStorage.getItem('preferredLanguage') === 'zh') initialLanguage = 'zh'; } catch (_) {}
 setLanguage(initialLanguage);
 
 (() => {
